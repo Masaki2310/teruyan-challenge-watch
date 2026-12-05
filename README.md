@@ -6,7 +6,7 @@ A Zepp OS mini app for the Amazfit GTS 4 smartwatch: an endless water-athletics 
 
 ## About
 
-- Same characters and game design as the [web edition](https://masaki2310.github.io/teruyan-challenge/) and the Roblox edition (in development)
+- Same characters and game design as the web edition (private, insiders only) and the Roblox edition (in development)
 - Weather cycle (sun / rain / snow / thunder), character-specific hearts and scoring abilities, local best-score storage
 - No network access, no data collection — the game runs entirely on the watch
 
@@ -27,7 +27,7 @@ A Zepp OS mini app for the Amazfit GTS 4 smartwatch: an endless water-athletics 
 
 ## Related projects
 
-- Web edition: [play](https://masaki2310.github.io/teruyan-challenge/) · [source](https://github.com/Masaki2310/teruyan-challenge)
+- Web edition: private (insiders only)
 - Roblox edition: [teruyan-challenge-roblox](https://github.com/Masaki2310/teruyan-challenge-roblox)
 - Updates on X: [@teruyan_otoku](https://x.com/teruyan_otoku)
 
@@ -45,6 +45,6 @@ Amazfit GTS 4（Zepp OS）向けのミニアプリ版てるやんチャレンジ
 - ゲーム全体が1つのページスクリプト（約34KB）に収まった構成で、時計の低電力CPU向けに「画面の変化があった時だけ描画を送る」最適化を実装
 - このリポジトリに含むのはコードのみで、キャラクターの画像素材は含めていません
 
-関連: [Web版](https://masaki2310.github.io/teruyan-challenge/) / [Roblox版](https://github.com/Masaki2310/teruyan-challenge-roblox) / X [@teruyan_otoku](https://x.com/teruyan_otoku)
+関連: Web版（身内限定・非公開） / [Roblox版](https://github.com/Masaki2310/teruyan-challenge-roblox) / X [@teruyan_otoku](https://x.com/teruyan_otoku)
 
 © MASAKI. All rights reserved.（掲載コードはポートフォリオ目的のみ。再利用・再配布のライセンスは付与しません）
